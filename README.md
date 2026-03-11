@@ -43,6 +43,11 @@ return [
 ];
 ```
 
+For tests use demo api url:
+```env
+INFOFLOT_BASE_URI=https://demoapi.infoflot.com
+```
+
 ### Usage with helper method
 ```php
 $riverCruises = infoflot()->cruises()->type('river')->get();
