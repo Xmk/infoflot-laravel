@@ -12,6 +12,7 @@ use Illuminate\Support\Facades\Facade;
  * @method static \CryptoWeb\InfoflotApi\Factory citiesDepartures($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory citiesInRoutes($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory cruises($id = null)
+ * @method static \CryptoWeb\InfoflotApi\Factory discounts($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory onboardServices($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory publicPlaces($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory rivers($id = null)
@@ -25,8 +26,12 @@ use Illuminate\Support\Facades\Facade;
  * @method static \CryptoWeb\InfoflotApi\Factory ships($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory shipsActive($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory shipsMenu()
+ * @method static \CryptoWeb\InfoflotApi\Factory pointsInRoutes($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory popularRoutes($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory requests($id = null)
+ * @method static \CryptoWeb\InfoflotApi\Factory suggestions($id = null)
+ * @method static \CryptoWeb\InfoflotApi\Factory suggestionTypes($id = null)
+ * @method static \CryptoWeb\InfoflotApi\Factory idTypes()
  *
  * @see \CryptoWeb\InfoflotApi\Factory
  */
