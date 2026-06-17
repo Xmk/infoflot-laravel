@@ -2,12 +2,13 @@
 
 namespace CryptoWeb\Infoflot\Facades;
 
+use CryptoWeb\InfoflotApi\Factory;
 use Illuminate\Support\Facades\Facade;
 
 /**
  * @see https://restapi.infoflot.com/docs/
  * @see https://github.com/Xmk/infoflot-api/blob/main/src/Factory.php
- * 
+ *
  * @method static \CryptoWeb\InfoflotApi\Factory cities($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory citiesDepartures($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory citiesInRoutes($id = null)
@@ -28,7 +29,7 @@ use Illuminate\Support\Facades\Facade;
  * @method static \CryptoWeb\InfoflotApi\Factory popularRoutes($id = null)
  * @method static \CryptoWeb\InfoflotApi\Factory requests($id = null)
  *
- * @see \CryptoWeb\InfoflotApi\Factory
+ * @see Factory
  */
 class Infoflot extends Facade
 {
